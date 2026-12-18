@@ -1,0 +1,1000 @@
+{
+  "metadata": {
+    "version": "FinQuest-ML-2026.1",
+    "model_type": "Hybrid Content-Based & KNN Neighborhood",
+    "num_lessons": 26,
+    "generated_timestamp": "2026-10-12"
+  },
+  "lessons": {
+    "What is Money?": {
+      "id": "w1-l1",
+      "world": "Money Basics",
+      "category": "Foundations",
+      "difficulty": 1,
+      "historical_avg_accuracy": 0.57,
+      "historical_review_rate": 0.75,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w1-l2",
+          "title": "Needs vs Wants",
+          "world": "Money Basics",
+          "similarity_score": 0.6202
+        },
+        {
+          "lesson_id": "w1-l3",
+          "title": "Budgeting Basics",
+          "world": "Money Basics",
+          "similarity_score": 0.5212
+        },
+        {
+          "lesson_id": "w1-l4",
+          "title": "Inflation & Purchasing Power",
+          "world": "Money Basics",
+          "similarity_score": 0.497
+        },
+        {
+          "lesson_id": "w1-l5",
+          "title": "Emergency Funds",
+          "world": "Money Basics",
+          "similarity_score": 0.4833
+        }
+      ]
+    },
+    "Needs vs Wants": {
+      "id": "w1-l2",
+      "world": "Money Basics",
+      "category": "Cash Flow",
+      "difficulty": 1,
+      "historical_avg_accuracy": 0.6,
+      "historical_review_rate": 0.7,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w1-l1",
+          "title": "What is Money?",
+          "world": "Money Basics",
+          "similarity_score": 0.6202
+        },
+        {
+          "lesson_id": "w2-l1",
+          "title": "Savings Account & DICGC",
+          "world": "Saving & Banking",
+          "similarity_score": 0.4978
+        },
+        {
+          "lesson_id": "w8-l1",
+          "title": "Digital Arrest & Phishing Shield",
+          "world": "Safety & Scam Defense",
+          "similarity_score": 0.4946
+        },
+        {
+          "lesson_id": "w1-l3",
+          "title": "Budgeting Basics",
+          "world": "Money Basics",
+          "similarity_score": 0.388
+        }
+      ]
+    },
+    "Budgeting Basics": {
+      "id": "w1-l3",
+      "world": "Money Basics",
+      "category": "Budgeting",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.5,
+      "historical_review_rate": 0.89,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w1-l5",
+          "title": "Emergency Funds",
+          "world": "Money Basics",
+          "similarity_score": 0.6062
+        },
+        {
+          "lesson_id": "w1-l6",
+          "title": "Opportunity Cost",
+          "world": "Money Basics",
+          "similarity_score": 0.5909
+        },
+        {
+          "lesson_id": "w1-l4",
+          "title": "Inflation & Purchasing Power",
+          "world": "Money Basics",
+          "similarity_score": 0.589
+        },
+        {
+          "lesson_id": "w4-l1",
+          "title": "Credit Score & CIBIL Basics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.5467
+        }
+      ]
+    },
+    "Inflation & Purchasing Power": {
+      "id": "w1-l4",
+      "world": "Money Basics",
+      "category": "Macroeconomics",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.5,
+      "historical_review_rate": 0.86,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w1-l3",
+          "title": "Budgeting Basics",
+          "world": "Money Basics",
+          "similarity_score": 0.589
+        },
+        {
+          "lesson_id": "w1-l5",
+          "title": "Emergency Funds",
+          "world": "Money Basics",
+          "similarity_score": 0.5597
+        },
+        {
+          "lesson_id": "w1-l6",
+          "title": "Opportunity Cost",
+          "world": "Money Basics",
+          "similarity_score": 0.549
+        },
+        {
+          "lesson_id": "w4-l1",
+          "title": "Credit Score & CIBIL Basics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.5041
+        }
+      ]
+    },
+    "Emergency Funds": {
+      "id": "w1-l5",
+      "world": "Money Basics",
+      "category": "Savings",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.47,
+      "historical_review_rate": 0.88,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w1-l3",
+          "title": "Budgeting Basics",
+          "world": "Money Basics",
+          "similarity_score": 0.6062
+        },
+        {
+          "lesson_id": "w3-l3",
+          "title": "Mutual Funds & SIP Investing",
+          "world": "Investing",
+          "similarity_score": 0.6047
+        },
+        {
+          "lesson_id": "w1-l6",
+          "title": "Opportunity Cost",
+          "world": "Money Basics",
+          "similarity_score": 0.5674
+        },
+        {
+          "lesson_id": "w1-l4",
+          "title": "Inflation & Purchasing Power",
+          "world": "Money Basics",
+          "similarity_score": 0.5597
+        }
+      ]
+    },
+    "Opportunity Cost": {
+      "id": "w1-l6",
+      "world": "Money Basics",
+      "category": "Decision Making",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.48,
+      "historical_review_rate": 0.89,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w1-l3",
+          "title": "Budgeting Basics",
+          "world": "Money Basics",
+          "similarity_score": 0.5909
+        },
+        {
+          "lesson_id": "w1-l5",
+          "title": "Emergency Funds",
+          "world": "Money Basics",
+          "similarity_score": 0.5674
+        },
+        {
+          "lesson_id": "w1-l4",
+          "title": "Inflation & Purchasing Power",
+          "world": "Money Basics",
+          "similarity_score": 0.549
+        },
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.528
+        }
+      ]
+    },
+    "Savings Account & DICGC": {
+      "id": "w2-l1",
+      "world": "Saving & Banking",
+      "category": "Banking",
+      "difficulty": 1,
+      "historical_avg_accuracy": 0.6,
+      "historical_review_rate": 0.68,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w2-l5",
+          "title": "Digital Banking Fraud Defense",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5096
+        },
+        {
+          "lesson_id": "w1-l2",
+          "title": "Needs vs Wants",
+          "world": "Money Basics",
+          "similarity_score": 0.4978
+        },
+        {
+          "lesson_id": "w8-l1",
+          "title": "Digital Arrest & Phishing Shield",
+          "world": "Safety & Scam Defense",
+          "similarity_score": 0.489
+        },
+        {
+          "lesson_id": "w1-l1",
+          "title": "What is Money?",
+          "world": "Money Basics",
+          "similarity_score": 0.4608
+        }
+      ]
+    },
+    "Compound Interest Magic": {
+      "id": "w2-l2",
+      "world": "Saving & Banking",
+      "category": "Interest Mathematics",
+      "difficulty": 3,
+      "historical_avg_accuracy": 0.38,
+      "historical_review_rate": 0.98,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.7135
+        },
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.6626
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.6613
+        },
+        {
+          "lesson_id": "w7-l1",
+          "title": "PPF & National Pension System (NPS)",
+          "world": "Retirement & Long-Term",
+          "similarity_score": 0.6597
+        }
+      ]
+    },
+    "UPI & Digital Payment Security": {
+      "id": "w2-l3",
+      "world": "Saving & Banking",
+      "category": "Digital Payments",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.5,
+      "historical_review_rate": 0.86,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w2-l5",
+          "title": "Digital Banking Fraud Defense",
+          "world": "Saving & Banking",
+          "similarity_score": 0.6934
+        },
+        {
+          "lesson_id": "w2-l4",
+          "title": "Fixed & Recurring Deposits",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5533
+        },
+        {
+          "lesson_id": "w2-l2",
+          "title": "Compound Interest Magic",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5288
+        },
+        {
+          "lesson_id": "w3-l5",
+          "title": "Ponzi Schemes & Fraud Avoidance",
+          "world": "Investing",
+          "similarity_score": 0.487
+        }
+      ]
+    },
+    "Fixed & Recurring Deposits": {
+      "id": "w2-l4",
+      "world": "Saving & Banking",
+      "category": "Deposits",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.48,
+      "historical_review_rate": 0.92,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w2-l5",
+          "title": "Digital Banking Fraud Defense",
+          "world": "Saving & Banking",
+          "similarity_score": 0.6099
+        },
+        {
+          "lesson_id": "w2-l2",
+          "title": "Compound Interest Magic",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5848
+        },
+        {
+          "lesson_id": "w2-l3",
+          "title": "UPI & Digital Payment Security",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5533
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.5378
+        }
+      ]
+    },
+    "Digital Banking Fraud Defense": {
+      "id": "w2-l5",
+      "world": "Saving & Banking",
+      "category": "Cyber Safety",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.51,
+      "historical_review_rate": 0.87,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w2-l3",
+          "title": "UPI & Digital Payment Security",
+          "world": "Saving & Banking",
+          "similarity_score": 0.6934
+        },
+        {
+          "lesson_id": "w2-l4",
+          "title": "Fixed & Recurring Deposits",
+          "world": "Saving & Banking",
+          "similarity_score": 0.6099
+        },
+        {
+          "lesson_id": "w2-l2",
+          "title": "Compound Interest Magic",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5843
+        },
+        {
+          "lesson_id": "w8-l1",
+          "title": "Digital Arrest & Phishing Shield",
+          "world": "Safety & Scam Defense",
+          "similarity_score": 0.5809
+        }
+      ]
+    },
+    "Risk & Return Dynamics": {
+      "id": "w3-l1",
+      "world": "Investing",
+      "category": "Investing Principles",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.49,
+      "historical_review_rate": 0.88,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w3-l3",
+          "title": "Mutual Funds & SIP Investing",
+          "world": "Investing",
+          "similarity_score": 0.6024
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.5786
+        },
+        {
+          "lesson_id": "w3-l5",
+          "title": "Ponzi Schemes & Fraud Avoidance",
+          "world": "Investing",
+          "similarity_score": 0.5755
+        },
+        {
+          "lesson_id": "w3-l4",
+          "title": "Diversification & Asset Allocation",
+          "world": "Investing",
+          "similarity_score": 0.5606
+        }
+      ]
+    },
+    "Stocks & Equity Ownership": {
+      "id": "w3-l2",
+      "world": "Investing",
+      "category": "Equities",
+      "difficulty": 3,
+      "historical_avg_accuracy": 0.41,
+      "historical_review_rate": 0.99,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w3-l4",
+          "title": "Diversification & Asset Allocation",
+          "world": "Investing",
+          "similarity_score": 0.693
+        },
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.6665
+        },
+        {
+          "lesson_id": "w7-l1",
+          "title": "PPF & National Pension System (NPS)",
+          "world": "Retirement & Long-Term",
+          "similarity_score": 0.6655
+        },
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6654
+        }
+      ]
+    },
+    "Mutual Funds & SIP Investing": {
+      "id": "w3-l3",
+      "world": "Investing",
+      "category": "Mutual Funds",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.48,
+      "historical_review_rate": 0.87,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w1-l5",
+          "title": "Emergency Funds",
+          "world": "Money Basics",
+          "similarity_score": 0.6047
+        },
+        {
+          "lesson_id": "w3-l1",
+          "title": "Risk & Return Dynamics",
+          "world": "Investing",
+          "similarity_score": 0.6024
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.5587
+        },
+        {
+          "lesson_id": "w3-l5",
+          "title": "Ponzi Schemes & Fraud Avoidance",
+          "world": "Investing",
+          "similarity_score": 0.5478
+        }
+      ]
+    },
+    "Diversification & Asset Allocation": {
+      "id": "w3-l4",
+      "world": "Investing",
+      "category": "Portfolio Strategy",
+      "difficulty": 3,
+      "historical_avg_accuracy": 0.4,
+      "historical_review_rate": 0.96,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.693
+        },
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.6575
+        },
+        {
+          "lesson_id": "w7-l1",
+          "title": "PPF & National Pension System (NPS)",
+          "world": "Retirement & Long-Term",
+          "similarity_score": 0.6564
+        },
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6562
+        }
+      ]
+    },
+    "Ponzi Schemes & Fraud Avoidance": {
+      "id": "w3-l5",
+      "world": "Investing",
+      "category": "Scam Prevention",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.49,
+      "historical_review_rate": 0.91,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w3-l1",
+          "title": "Risk & Return Dynamics",
+          "world": "Investing",
+          "similarity_score": 0.5755
+        },
+        {
+          "lesson_id": "w2-l5",
+          "title": "Digital Banking Fraud Defense",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5653
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.5639
+        },
+        {
+          "lesson_id": "w3-l3",
+          "title": "Mutual Funds & SIP Investing",
+          "world": "Investing",
+          "similarity_score": 0.5478
+        }
+      ]
+    },
+    "Credit Score & CIBIL Basics": {
+      "id": "w4-l1",
+      "world": "Credit & Debt",
+      "category": "Credit Bureau",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.47,
+      "historical_review_rate": 0.92,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w4-l3",
+          "title": "Credit Cards & Interest Traps",
+          "world": "Credit & Debt",
+          "similarity_score": 0.7577
+        },
+        {
+          "lesson_id": "w4-l4",
+          "title": "Good Debt vs Bad Debt",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6904
+        },
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6833
+        },
+        {
+          "lesson_id": "w1-l3",
+          "title": "Budgeting Basics",
+          "world": "Money Basics",
+          "similarity_score": 0.5467
+        }
+      ]
+    },
+    "Loans & EMI Mathematics": {
+      "id": "w4-l2",
+      "world": "Credit & Debt",
+      "category": "Debt Mechanics",
+      "difficulty": 3,
+      "historical_avg_accuracy": 0.41,
+      "historical_review_rate": 0.98,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w4-l4",
+          "title": "Good Debt vs Bad Debt",
+          "world": "Credit & Debt",
+          "similarity_score": 0.7495
+        },
+        {
+          "lesson_id": "w2-l2",
+          "title": "Compound Interest Magic",
+          "world": "Saving & Banking",
+          "similarity_score": 0.7135
+        },
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.7061
+        },
+        {
+          "lesson_id": "w4-l1",
+          "title": "Credit Score & CIBIL Basics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6833
+        }
+      ]
+    },
+    "Credit Cards & Interest Traps": {
+      "id": "w4-l3",
+      "world": "Credit & Debt",
+      "category": "Credit Cards",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.51,
+      "historical_review_rate": 0.84,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w4-l1",
+          "title": "Credit Score & CIBIL Basics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.7577
+        },
+        {
+          "lesson_id": "w4-l4",
+          "title": "Good Debt vs Bad Debt",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6412
+        },
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.5993
+        },
+        {
+          "lesson_id": "w2-l5",
+          "title": "Digital Banking Fraud Defense",
+          "world": "Saving & Banking",
+          "similarity_score": 0.478
+        }
+      ]
+    },
+    "Good Debt vs Bad Debt": {
+      "id": "w4-l4",
+      "world": "Credit & Debt",
+      "category": "Debt Strategy",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.48,
+      "historical_review_rate": 0.92,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.7495
+        },
+        {
+          "lesson_id": "w4-l1",
+          "title": "Credit Score & CIBIL Basics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6904
+        },
+        {
+          "lesson_id": "w4-l3",
+          "title": "Credit Cards & Interest Traps",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6412
+        },
+        {
+          "lesson_id": "w3-l4",
+          "title": "Diversification & Asset Allocation",
+          "world": "Investing",
+          "similarity_score": 0.5584
+        }
+      ]
+    },
+    "Income Tax Regimes in India": {
+      "id": "w5-l1",
+      "world": "Taxes & Laws",
+      "category": "Direct Taxation",
+      "difficulty": 3,
+      "historical_avg_accuracy": 0.4,
+      "historical_review_rate": 0.97,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.7617
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.6605
+        },
+        {
+          "lesson_id": "w7-l1",
+          "title": "PPF & National Pension System (NPS)",
+          "world": "Retirement & Long-Term",
+          "similarity_score": 0.6579
+        },
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6576
+        }
+      ]
+    },
+    "TDS & Capital Gains Basics": {
+      "id": "w5-l2",
+      "world": "Taxes & Laws",
+      "category": "Tax Mechanics",
+      "difficulty": 3,
+      "historical_avg_accuracy": 0.39,
+      "historical_review_rate": 0.98,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w5-l1",
+          "title": "Income Tax Regimes in India",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.7617
+        },
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.7061
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.6665
+        },
+        {
+          "lesson_id": "w7-l1",
+          "title": "PPF & National Pension System (NPS)",
+          "world": "Retirement & Long-Term",
+          "similarity_score": 0.664
+        }
+      ]
+    },
+    "GST & Indirect Taxes": {
+      "id": "w5-l3",
+      "world": "Taxes & Laws",
+      "category": "Indirect Tax",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.49,
+      "historical_review_rate": 0.85,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.6163
+        },
+        {
+          "lesson_id": "w5-l1",
+          "title": "Income Tax Regimes in India",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.6099
+        },
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.4818
+        },
+        {
+          "lesson_id": "w3-l5",
+          "title": "Ponzi Schemes & Fraud Avoidance",
+          "world": "Investing",
+          "similarity_score": 0.4786
+        }
+      ]
+    },
+    "Life & Health Insurance Essentials": {
+      "id": "w6-l1",
+      "world": "Insurance & Safety",
+      "category": "Insurance",
+      "difficulty": 2,
+      "historical_avg_accuracy": 0.5,
+      "historical_review_rate": 0.84,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w2-l5",
+          "title": "Digital Banking Fraud Defense",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5133
+        },
+        {
+          "lesson_id": "w3-l5",
+          "title": "Ponzi Schemes & Fraud Avoidance",
+          "world": "Investing",
+          "similarity_score": 0.4726
+        },
+        {
+          "lesson_id": "w1-l3",
+          "title": "Budgeting Basics",
+          "world": "Money Basics",
+          "similarity_score": 0.4711
+        },
+        {
+          "lesson_id": "w4-l4",
+          "title": "Good Debt vs Bad Debt",
+          "world": "Credit & Debt",
+          "similarity_score": 0.4707
+        }
+      ]
+    },
+    "PPF & National Pension System (NPS)": {
+      "id": "w7-l1",
+      "world": "Retirement & Long-Term",
+      "category": "Retirement Vehicles",
+      "difficulty": 3,
+      "historical_avg_accuracy": 0.4,
+      "historical_review_rate": 0.98,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w3-l2",
+          "title": "Stocks & Equity Ownership",
+          "world": "Investing",
+          "similarity_score": 0.6655
+        },
+        {
+          "lesson_id": "w5-l2",
+          "title": "TDS & Capital Gains Basics",
+          "world": "Taxes & Laws",
+          "similarity_score": 0.664
+        },
+        {
+          "lesson_id": "w4-l2",
+          "title": "Loans & EMI Mathematics",
+          "world": "Credit & Debt",
+          "similarity_score": 0.6623
+        },
+        {
+          "lesson_id": "w2-l2",
+          "title": "Compound Interest Magic",
+          "world": "Saving & Banking",
+          "similarity_score": 0.6597
+        }
+      ]
+    },
+    "Digital Arrest & Phishing Shield": {
+      "id": "w8-l1",
+      "world": "Safety & Scam Defense",
+      "category": "Cyber Safety",
+      "difficulty": 1,
+      "historical_avg_accuracy": 0.59,
+      "historical_review_rate": 0.73,
+      "similar_recommendations": [
+        {
+          "lesson_id": "w2-l5",
+          "title": "Digital Banking Fraud Defense",
+          "world": "Saving & Banking",
+          "similarity_score": 0.5809
+        },
+        {
+          "lesson_id": "w1-l2",
+          "title": "Needs vs Wants",
+          "world": "Money Basics",
+          "similarity_score": 0.4946
+        },
+        {
+          "lesson_id": "w2-l1",
+          "title": "Savings Account & DICGC",
+          "world": "Saving & Banking",
+          "similarity_score": 0.489
+        },
+        {
+          "lesson_id": "w1-l1",
+          "title": "What is Money?",
+          "world": "Money Basics",
+          "similarity_score": 0.471
+        }
+      ]
+    }
+  },
+  "concept_difficulty_index": {
+    "What is Money?": {
+      "difficulty": 1,
+      "avg_accuracy": 0.57
+    },
+    "Needs vs Wants": {
+      "difficulty": 1,
+      "avg_accuracy": 0.6
+    },
+    "Budgeting Basics": {
+      "difficulty": 2,
+      "avg_accuracy": 0.5
+    },
+    "Inflation & Purchasing Power": {
+      "difficulty": 2,
+      "avg_accuracy": 0.5
+    },
+    "Emergency Funds": {
+      "difficulty": 2,
+      "avg_accuracy": 0.47
+    },
+    "Opportunity Cost": {
+      "difficulty": 2,
+      "avg_accuracy": 0.48
+    },
+    "Savings Account & DICGC": {
+      "difficulty": 1,
+      "avg_accuracy": 0.6
+    },
+    "Compound Interest Magic": {
+      "difficulty": 3,
+      "avg_accuracy": 0.38
+    },
+    "UPI & Digital Payment Security": {
+      "difficulty": 2,
+      "avg_accuracy": 0.5
+    },
+    "Fixed & Recurring Deposits": {
+      "difficulty": 2,
+      "avg_accuracy": 0.48
+    },
+    "Digital Banking Fraud Defense": {
+      "difficulty": 2,
+      "avg_accuracy": 0.51
+    },
+    "Risk & Return Dynamics": {
+      "difficulty": 2,
+      "avg_accuracy": 0.49
+    },
+    "Stocks & Equity Ownership": {
+      "difficulty": 3,
+      "avg_accuracy": 0.41
+    },
+    "Mutual Funds & SIP Investing": {
+      "difficulty": 2,
+      "avg_accuracy": 0.48
+    },
+    "Diversification & Asset Allocation": {
+      "difficulty": 3,
+      "avg_accuracy": 0.4
+    },
+    "Ponzi Schemes & Fraud Avoidance": {
+      "difficulty": 2,
+      "avg_accuracy": 0.49
+    },
+    "Credit Score & CIBIL Basics": {
+      "difficulty": 2,
+      "avg_accuracy": 0.47
+    },
+    "Loans & EMI Mathematics": {
+      "difficulty": 3,
+      "avg_accuracy": 0.41
+    },
+    "Credit Cards & Interest Traps": {
+      "difficulty": 2,
+      "avg_accuracy": 0.51
+    },
+    "Good Debt vs Bad Debt": {
+      "difficulty": 2,
+      "avg_accuracy": 0.48
+    },
+    "Income Tax Regimes in India": {
+      "difficulty": 3,
+      "avg_accuracy": 0.4
+    },
+    "TDS & Capital Gains Basics": {
+      "difficulty": 3,
+      "avg_accuracy": 0.39
+    },
+    "GST & Indirect Taxes": {
+      "difficulty": 2,
+      "avg_accuracy": 0.49
+    },
+    "Life & Health Insurance Essentials": {
+      "difficulty": 2,
+      "avg_accuracy": 0.5
+    },
+    "PPF & National Pension System (NPS)": {
+      "difficulty": 3,
+      "avg_accuracy": 0.4
+    },
+    "Digital Arrest & Phishing Shield": {
+      "difficulty": 1,
+      "avg_accuracy": 0.59
+    }
+  }
+}

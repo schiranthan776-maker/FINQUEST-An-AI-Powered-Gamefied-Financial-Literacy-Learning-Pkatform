@@ -1,0 +1,27 @@
+id,title,world,difficulty,category
+w1-l1,What is Money?,Money Basics,1,Foundations
+w1-l2,Needs vs Wants,Money Basics,1,Cash Flow
+w1-l3,Budgeting Basics,Money Basics,2,Budgeting
+w1-l4,Inflation & Purchasing Power,Money Basics,2,Macroeconomics
+w1-l5,Emergency Funds,Money Basics,2,Savings
+w1-l6,Opportunity Cost,Money Basics,2,Decision Making
+w2-l1,Savings Account & DICGC,Saving & Banking,1,Banking
+w2-l2,Compound Interest Magic,Saving & Banking,3,Interest Mathematics
+w2-l3,UPI & Digital Payment Security,Saving & Banking,2,Digital Payments
+w2-l4,Fixed & Recurring Deposits,Saving & Banking,2,Deposits
+w2-l5,Digital Banking Fraud Defense,Saving & Banking,2,Cyber Safety
+w3-l1,Risk & Return Dynamics,Investing,2,Investing Principles
+w3-l2,Stocks & Equity Ownership,Investing,3,Equities
+w3-l3,Mutual Funds & SIP Investing,Investing,2,Mutual Funds
+w3-l4,Diversification & Asset Allocation,Investing,3,Portfolio Strategy
+w3-l5,Ponzi Schemes & Fraud Avoidance,Investing,2,Scam Prevention
+w4-l1,Credit Score & CIBIL Basics,Credit & Debt,2,Credit Bureau
+w4-l2,Loans & EMI Mathematics,Credit & Debt,3,Debt Mechanics
+w4-l3,Credit Cards & Interest Traps,Credit & Debt,2,Credit Cards
+w4-l4,Good Debt vs Bad Debt,Credit & Debt,2,Debt Strategy
+w5-l1,Income Tax Regimes in India,Taxes & Laws,3,Direct Taxation
+w5-l2,TDS & Capital Gains Basics,Taxes & Laws,3,Tax Mechanics
+w5-l3,GST & Indirect Taxes,Taxes & Laws,2,Indirect Tax
+w6-l1,Life & Health Insurance Essentials,Insurance & Safety,2,Insurance
+w7-l1,PPF & National Pension System (NPS),Retirement & Long-Term,3,Retirement Vehicles
+w8-l1,Digital Arrest & Phishing Shield,Safety & Scam Defense,1,Cyber Safety
